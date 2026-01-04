@@ -1,3 +1,4 @@
-CS student at ELTE, currently in my last semester :) 
+CS student at ELTE, in my last semester.
 interested in fintech, data science and cybersecuruty. 
-classicaly trained musician!
+currently working on my thesis, and searching for meaningful projects and places where I can learn and grow. 
+in my free time I love to sing and read :) 
